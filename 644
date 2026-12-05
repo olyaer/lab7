@@ -1,0 +1,7 @@
+def check(x,y):
+    return("NO","YES")[abs(x) <= 1 and abs(y) <= 1]
+
+for i in range(2):
+    x=float(input())
+    y=float(input())
+    print(check(x,y))
